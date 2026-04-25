@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hotel Rocca — 14-suite boutique hotel in Positano, Amalfi Coast. Every suite faces the sea. Private terrace, cliff-top restaurant, direct beach access. Book direct and save 10%.">
+  <meta property="og:title" content="Hotel Rocca — Positano, Amalfi Coast">
+  <meta property="og:description" content="14 suites · Every room sea-facing · Cliff-top restaurant · Private beach · Amalfi Coast">
+  <meta property="og:image" content="https://images.pexels.com/photos/36681295/pexels-photo-36681295.jpeg?auto=compress&cs=tinysrgb&w=1200&q=80">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hotel-rocca.pages.dev/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#f5f0e8">
+  <title>Hotel Rocca — Boutique Hotel Positano Amalfi Coast | Sea-Facing Suites</title>
+  <meta name="keywords" content="boutique hotel Positano, hotel Amalfi Coast, luxury hotel Positano, sea view hotel Italy, boutique hotel Campania, Amalfi Coast accommodation">
+  <link rel="canonical" href="https://hotel-rocca.pages.dev/">
+  <link rel="alternate" hreflang="en" href="https://hotel-rocca.pages.dev/">
+  <link rel="alternate" hreflang="it" href="https://hotel-rocca.pages.dev/it/">
+  <link rel="alternate" hreflang="de" href="https://hotel-rocca.pages.dev/de/">
+  <link rel="alternate" hreflang="fr" href="https://hotel-rocca.pages.dev/fr/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Hotel",
+    "name": "Hotel Rocca",
+    "description": "Hotel Rocca is a 14-suite boutique hotel carved into the cliffs of Positano on the Amalfi Coast. Every suite faces the Tyrrhenian Sea. Cliff-top restaurant, private terrace, direct beach access.",
+    "url": "https://hotel-rocca.pages.dev",
+    "telephone": "+393391234567",
+    "priceRange": "€€€€",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Via Cristoforo Colombo 12",
+      "addressLocality": "Positano",
+      "addressRegion": "Campania",
+      "postalCode": "84017",
+      "addressCountry": "IT"
+    },
+    "geo": {"@type": "GeoCoordinates", "latitude": 40.6281, "longitude": 14.4845},
+    "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.97", "reviewCount": "112"},
+    "numberOfRooms": 14
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap"></noscript>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* ── AMALFI RIVIERA — Hotel Rocca override ── */
+    :root {
+      --cream:       #f5f0e8;
+      --cream-dark:  #ede6d8;
+      --terracotta:  #c26040;
+      --olive:       #b8963e;
+      --olive-dark:  #8a6e28;
+      --dark:        #0f2036;
+      --stone:       #8a7e72;
+      --text:        #2e2419;
+      --text-light:  #6e6058;
+      --font-serif:  'Cormorant Garamond', Georgia, serif;
+      --font-sans:   'DM Sans', -apple-system, sans-serif;
+    }
+    body { background: var(--cream); }
+
+    /* Hero — Positano panorama */
+    .hero-bg {
+      background-image: url('https://images.pexels.com/photos/36681295/pexels-photo-36681295.jpeg?auto=compress&cs=tinysrgb&w=1920&q=85') !important;
+      background-position: center center !important;
+    }
+    .hero-overlay {
+      background: linear-gradient(to bottom, rgba(15,32,54,0.35) 0%, rgba(15,32,54,0.72) 100%) !important;
+    }
+
+    /* Nav */
+    #nav.scrolled { background: rgba(245,240,232,0.97) !important; }
+    #nav.scrolled .nav-logo { color: var(--dark); }
+    .nav-links a:hover { color: var(--terracotta); }
+
+    /* Typography */
+    h1 { font-size: clamp(3rem, 7vw, 6.5rem); font-weight: 300; }
+    h2 { font-size: clamp(2rem, 4.5vw, 4rem); font-weight: 300; }
+    h3 { font-size: clamp(1.5rem, 2.5vw, 2.2rem); font-weight: 300; }
+
+    /* Eyebrow */
+    .eyebrow { color: var(--terracotta); letter-spacing: 4px; }
+
+    /* Stats bar */
+    .stats-bar { background: var(--dark); }
+
+    /* Section alternating */
+    #amenities { background: var(--cream-dark); }
+    #reviews { background: var(--cream); }
+
+    /* Buttons */
+    .btn-dark { background: var(--dark); color: var(--cream); }
+    .btn-dark:hover { background: var(--terracotta); }
+    .btn-terracotta { background: var(--terracotta); }
+    .btn-terracotta:hover { background: #a04e30; }
+
+    /* Footer */
+    footer { background: var(--dark); }
+
+    /* Divider */
+    .divider { background: var(--terracotta); opacity: 0.35; }
+
+    /* Score */
+    .score-big { color: var(--dark); }
+    .score-stars { color: var(--olive); }
+
+    /* Gallery eyebrow */
+    .gallery-hero .eyebrow { color: var(--terracotta); }
+
+    /* Saving badge */
+    .saving { background: var(--terracotta); }
+
+    /* Room type badges */
+    .room-badge {
+      display: inline-block;
+      font-size: 0.58rem;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      border: 1px solid var(--terracotta);
+      color: var(--terracotta);
+      padding: 4px 14px;
+      margin-bottom: 18px;
+    }
+
+    /* Restaurant strip */
+    .restaurant-strip {
+      background: var(--dark);
+      padding: 60px;
+      text-align: center;
+    }
+    .restaurant-strip .eyebrow { color: rgba(255,255,255,0.45); }
+    .restaurant-strip h3 { color: var(--cream); font-style: italic; margin-bottom: 16px; }
+    .restaurant-strip p { color: var(--stone); max-width: 600px; margin: 0 auto 28px; }
+  </style>
+</head>
+<body>
+
+<nav id="nav">
+  <a href="#" class="nav-logo">Hotel Rocca</a>
+  <ul class="nav-links">
+    <li><a href="#about">The Hotel</a></li>
+    <li><a href="#suites">Suites</a></li>
+    <li><a href="#dining">Dining</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#book" class="nav-book">Reserve</a></li>
+  </ul>
+  <button class="nav-burger" id="burger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu">
+  <a href="#about" class="mob-link">The Hotel</a>
+  <a href="#suites" class="mob-link">Suites</a>
+  <a href="#dining" class="mob-link">Dining</a>
+  <a href="#gallery" class="mob-link">Gallery</a>
+  <a href="#book" class="mob-book">Reserve</a>
+</div>
+
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="eyebrow" style="color:rgba(255,255,255,0.6)">Positano · Amalfi Coast · Italy</p>
+    <h1>Where the Cliff<br><em>Meets the Sea.</em></h1>
+    <p>14 suites &nbsp;·&nbsp; Sea-facing, every one &nbsp;·&nbsp; Private beach</p>
+    <div class="hero-btns">
+      <a href="#book" class="btn btn-dark">Check Availability</a>
+      <a href="#suites" class="btn btn-outline-light">View Suites</a>
+    </div>
+  </div>
+  <div class="hero-scroll" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <div id="intro">
+    <div class="inner">
+      <p class="eyebrow">Positano, Since 1897</p>
+      <h2>A Hotel in the Cliff Itself</h2>
+      <div class="divider"></div>
+      <p>Hotel Rocca began as a private residence in 1897, built into the living rock of the Positano hillside by a Neapolitan shipping family. Converted to a hotel in 1958, it has been welcoming guests who want something different from Amalfi — not a resort, not a palace, but a place that feels genuinely inhabited.</p>
+      <br>
+      <p>Fourteen suites. Every one faces the Tyrrhenian Sea. No two are the same size or shape — the cliff dictates the geometry. The terrace restaurant has been serving the same lemon pasta since 1961. The private beach is a seven-minute walk down the cliff path. The boat to Capri leaves at nine.</p>
+    </div>
+  </div>
+</section>
+
+<div class="stats-bar">
+  <div class="stat"><span class="stat-num">14</span><span class="stat-label">Suites</span></div>
+  <div class="stat"><span class="stat-num">4.97</span><span class="stat-label">Guest Rating</span></div>
+  <div class="stat"><span class="stat-num">112</span><span class="stat-label">5-Star Reviews</span></div>
+  <div class="stat"><span class="stat-num">1897</span><span class="stat-label">Est.</span></div>
+</div>
+
+<section id="suites">
+
+<div class="editorial">
+  <div class="editorial-img">
+    <img src="https://images.pexels.com/photos/9956491/pexels-photo-9956491.jpeg?auto=compress&cs=tinysrgb&w=900&q=80" alt="Hotel Rocca terrace suite with Amalfi Coast panorama" loading="lazy">
+  </div>
+  <div class="editorial-text">
+    <div class="room-badge">Cliff Suite</div>
+    <p class="eyebrow">The Suites</p>
+    <h3>Cut into the Rock, Open to the Sea</h3>
+    <p>Every suite at Hotel Rocca is positioned to face the water. The largest — the Panorama Suite on the third terrace — has a private plunge pool cantilevered over the cliff edge. The smallest is also the oldest: a vaulted stone room on the first level, in use since 1897, with the same tile floor and a window the size of a painting.</p>
+    <p>All suites include direct terrace access, handmade Vietri ceramic bathroom fixtures, and a daily arrangement of local citrus and Amalfi lemons. Check-in is unhurried. The view greets you before the staff does.</p>
+    <a href="#book" class="btn btn-dark" style="margin-top:8px;">Check Availability</a>
+  </div>
+</div>
+
+<div class="editorial reverse">
+  <div class="editorial-img">
+    <img src="https://images.pexels.com/photos/19102633/pexels-photo-19102633.jpeg?auto=compress&cs=tinysrgb&w=900&q=80" alt="Hotel Rocca terrace garden with Amalfi Coast view" loading="lazy">
+  </div>
+  <div class="editorial-text">
+    <div class="room-badge">Panorama Suite</div>
+    <p class="eyebrow">The Terraces</p>
+    <h3>Seven Terraces, Each a Garden</h3>
+    <p>The hotel climbs the cliff in seven terrace levels, each planted with lemon trees, bougainvillea, and rosemary from the hillside. The upper terraces are accessible only by foot — the stone stairway that runs from base to summit is part of the experience of staying here.</p>
+    <p>Breakfast is served on your private terrace between 7:30 and 11:00. In the afternoon, the terraces quieten. Most guests spend this time reading or looking at the sea.</p>
+  </div>
+</div>
+
+</section>
+
+<section id="dining">
+
+<div class="editorial">
+  <div class="editorial-img">
+    <img src="https://images.pexels.com/photos/26509809/pexels-photo-26509809.jpeg?auto=compress&cs=tinysrgb&w=900&q=80" alt="Hotel Rocca cliff-top restaurant overlooking the Amalfi Coast" loading="lazy">
+  </div>
+  <div class="editorial-text dark">
+    <p class="eyebrow" style="color:var(--terracotta)">Ristorante Rocca</p>
+    <h3>Same Kitchen Since 1961</h3>
+    <p>The restaurant occupies the highest terrace, with an unobstructed view of the coast from Positano to Praiano. Chef Marco Ferrante has run the kitchen since 2009, working with the same suppliers his predecessor did: hand-made pasta from the village below, fish brought up from the boats each morning, lemons from the hotel's own trees.</p>
+    <p>Dinner is served from 19:30 to 22:30. There is a wine list of 140 Campanian labels. Reservations for non-guests available Thursday to Sunday.</p>
+    <a href="https://wa.me/393391234567?text=Hello%2C%20I%27d%20like%20to%20reserve%20a%20table%20at%20Ristorante%20Rocca" class="btn btn-outline-light" style="margin-top:8px;" target="_blank" rel="noopener">Reserve a Table</a>
+  </div>
+</div>
+
+</section>
+
+<section id="amenities">
+  <div class="section-inner">
+    <div class="amenities-header fade-in">
+      <p class="eyebrow">The Experience</p>
+      <h2>What is Included</h2>
+    </div>
+    <div class="amenities-grid fade-in">
+      <div class="amenity"><div class="amenity-icon"></div><span class="amenity-name">14 Sea-Facing Suites</span><p class="amenity-desc">Every room oriented to the Tyrrhenian, each unique in form — the cliff decides the geometry</p></div>
+      <div class="amenity"><div class="amenity-icon"></div><span class="amenity-name">Private Terraces</span><p class="amenity-desc">Each suite opens onto its own terrace. Breakfast served here daily, lemon trees included</p></div>
+      <div class="amenity"><div class="amenity-icon"></div><span class="amenity-name">Cliff-Top Restaurant</span><p class="amenity-desc">Ristorante Rocca: same lemon pasta since 1961, 140 Campanian wines, sunset guaranteed</p></div>
+      <div class="amenity"><div class="amenity-icon"></div><span class="amenity-name">Private Beach</span><p class="amenity-desc">Seven minutes on foot down the cliff path. Sun beds reserved for guests. Boat hire available</p></div>
+      <div class="amenity"><div class="amenity-icon"></div><span class="amenity-name">Boat to Capri</span><p class="amenity-desc">Private transfer departs at 09:00. Day trips to Capri, Ravello, and the Fiordo di Furore arranged on request</p></div>
+      <div class="amenity"><div class="amenity-icon"></div><span class="amenity-name">Concierge</span><p class="amenity-desc">Boat hire, cooking classes with local families, wine cellar tours, private driver from Naples airport</p></div>
+      <div class="amenity"><div class="amenity-icon"></div><span class="amenity-name">Plunge Pool Suite</span><p class="amenity-desc">The Panorama Suite features a private plunge pool cantilevered over the cliff edge. Bookable on request</p></div>
+      <div class="amenity"><div class="amenity-icon"></div><span class="amenity-name">Vietri Ceramics</span><p class="amenity-desc">All bathrooms fitted with handmade tiles and fixtures from Vietri sul Mare, five kilometres up the coast</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="gallery-hero">
+    <p class="eyebrow" style="color:var(--terracotta)">Gallery</p>
+    <h2>Hotel Rocca in Pictures</h2>
+    <p style="color:var(--stone); margin-top:8px;">Click any image to explore</p>
+  </div>
+  <div class="gallery-grid">
+    <div class="gallery-item"><img src="https://images.pexels.com/photos/36681295/pexels-photo-36681295.jpeg?auto=compress&cs=tinysrgb&w=900&q=75" alt="Positano cliffside panorama" loading="lazy"></div>
+    <div class="gallery-item"><img src="https://images.pexels.com/photos/9956491/pexels-photo-9956491.jpeg?auto=compress&cs=tinysrgb&w=900&q=75" alt="Hotel terrace with Amalfi Coast view" loading="lazy"></div>
+    <div class="gallery-item"><img src="https://images.pexels.com/photos/19102633/pexels-photo-19102633.jpeg?auto=compress&cs=tinysrgb&w=900&q=75" alt="Terrace garden with sea view" loading="lazy"></div>
+    <div class="gallery-item"><img src="https://images.pexels.com/photos/26509809/pexels-photo-26509809.jpeg?auto=compress&cs=tinysrgb&w=900&q=75" alt="Restaurant terrace overlooking the sea" loading="lazy"></div>
+    <div class="gallery-item"><img src="https://images.pexels.com/photos/6507575/pexels-photo-6507575.jpeg?auto=compress&cs=tinysrgb&w=900&q=75" alt="Aerial view of Amalfi Coast" loading="lazy"></div>
+    <div class="gallery-item"><img src="https://images.pexels.com/photos/10550144/pexels-photo-10550144.jpeg?auto=compress&cs=tinysrgb&w=900&q=75" alt="Coastal hotel Amalfi from above" loading="lazy"></div>
+    <div class="gallery-item"><img src="https://images.pexels.com/photos/35438898/pexels-photo-35438898.jpeg?auto=compress&cs=tinysrgb&w=900&q=75" alt="Amalfi Coast from historical garden terrace" loading="lazy"></div>
+    <div class="gallery-item"><img src="https://images.pexels.com/photos/28904348/pexels-photo-28904348.jpeg?auto=compress&cs=tinysrgb&w=900&q=75" alt="Positano coastline with yachts" loading="lazy"></div>
+    <div class="gallery-item"><img src="https://images.pexels.com/photos/31176160/pexels-photo-31176160.jpeg?auto=compress&cs=tinysrgb&w=900&q=75" alt="Amalfi beach with colourful umbrellas" loading="lazy"></div>
+  </div>
+</section>
+
+<section id="reviews" class="section">
+  <div class="section-inner">
+    <div class="reviews-header fade-in">
+      <p class="eyebrow">Guest Reviews</p>
+      <div class="reviews-score">
+        <span class="score-big">4.97</span>
+        <div class="score-detail">
+          <div class="score-stars">★★★★★</div>
+          <div>112 verified reviews</div>
+        </div>
+      </div>
+    </div>
+    <div class="reviews-grid fade-in">
+      <div class="review-card">
+        <div class="review-quote">"</div>
+        <p class="review-text">There are many hotels on the Amalfi Coast. Most of them are impressive. Hotel Rocca is something different — it feels inhabited, accumulated, loved. The terrace breakfast alone is worth the journey. The lemon pasta at dinner even more so.</p>
+        <div class="review-author">Charlotte & Edward B.</div>
+        <div class="review-meta">London · September 2025</div>
+      </div>
+      <div class="review-card">
+        <div class="review-quote">"</div>
+        <p class="review-text">We have stayed on the Amalfi Coast seven times over twenty years. This was the first time we stayed somewhere that felt entirely private. The stone and the silence and the sea at once. Our suite was exactly the right size. We extended by three nights.</p>
+        <div class="review-author">Dr. Hans-Peter R.</div>
+        <div class="review-meta">Munich · August 2025</div>
+      </div>
+      <div class="review-card">
+        <div class="review-quote">"</div>
+        <p class="review-text">I was nervous to book directly — I expected a corporate experience. Instead the owner called before arrival to ask about dietary requirements. The attention throughout was extraordinary without ever feeling intrusive. This is what a great hotel does.</p>
+        <div class="review-author">Isabelle M.</div>
+        <div class="review-meta">Paris · July 2025</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="location" class="section">
+  <div class="section-inner">
+    <p class="eyebrow">Getting Here</p>
+    <h2>Positano, Amalfi Coast</h2>
+    <div class="location-grid fade-in">
+      <div class="location-map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3028.4!2d14.4845!3d40.6281!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x133bdc4c54c3c73b%3A0x0!2zNDDCsDM3JzQxLjIiTiAxNMKwMjknMDQuMiJF!5e0!3m2!1sen!2sit!4v1" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+      <div class="distances">
+        <p>Positano sits at the western end of the Amalfi Coast, 57 kilometres south of Naples. The most scenic approach is by ferry from Naples or Salerno. Private transfers from all major airports arranged on request.</p>
+        <div class="distance-item"><div class="distance-dot"></div><span class="distance-name">Naples Airport (NAP)</span><span class="distance-time">1 hr private transfer</span></div>
+        <div class="distance-item"><div class="distance-dot"></div><span class="distance-name">Naples Ferry Terminal</span><span class="distance-time">1 hr 15 min by ferry</span></div>
+        <div class="distance-item"><div class="distance-dot"></div><span class="distance-name">Ravello</span><span class="distance-time">30 min by road</span></div>
+        <div class="distance-item"><div class="distance-dot"></div><span class="distance-name">Capri (by boat)</span><span class="distance-time">40 min</span></div>
+        <div class="distance-item"><div class="distance-dot"></div><span class="distance-name">Pompeii</span><span class="distance-time">45 min by road</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="book" class="section">
+  <div class="book-inner">
+    <p class="eyebrow">Reserve Your Stay</p>
+    <h2>Book Hotel Rocca</h2>
+    <p class="subtitle">Book directly with us and save 10% on all stays. We reply within 24 hours. Flexible cancellation on direct bookings.</p>
+    <div class="book-grid fade-in">
+      <div class="book-option">
+        <p class="eyebrow book-option-eyebrow">Recommended</p>
+        <div class="saving">Save 10%</div>
+        <span class="book-option-title">Book Direct</span>
+        <p class="book-option-text">Write to us directly. Best rate guaranteed, flexible cancellation, personal service from the owners. Breakfast included on all direct bookings.</p>
+        <a href="https://wa.me/393391234567?text=Hello%2C%20I%27d%20like%20to%20enquire%20about%20Hotel%20Rocca" class="btn btn-whatsapp" target="_blank" rel="noopener">WhatsApp Enquiry</a>
+      </div>
+      <div class="book-option">
+        <p class="eyebrow book-option-eyebrow">Also Available</p>
+        <span class="book-option-title">Via Booking.com</span>
+        <p class="book-option-text">Prefer to book through a platform? We're on Booking.com with a 9.8 score and 112 verified reviews.</p>
+        <a href="https://www.booking.com" class="btn btn-outline-dark" target="_blank" rel="noopener">View on Booking.com</a>
+      </div>
+    </div>
+    <div class="enquiry-form-wrap fade-in">
+      <p class="eyebrow" style="text-align:center; margin-bottom:32px;">Or Send an Enquiry</p>
+      <form class="enquiry-form" name="enquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="enquiry">
+        <p style="display:none;"><label>Don't fill this out: <input name="bot-field"></label></p>
+        <div class="form-row">
+          <div class="form-group"><label for="name">Name</label><input type="text" id="name" name="name" required placeholder="Your name"></div>
+          <div class="form-group"><label for="email">Email</label><input type="email" id="email" name="email" required placeholder="your@email.com"></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label for="checkin">Arrival</label><input type="date" id="checkin" name="checkin"></div>
+          <div class="form-group"><label for="checkout">Departure</label><input type="date" id="checkout" name="checkout"></div>
+          <div class="form-group"><label for="guests">Guests</label><select id="guests" name="guests"><option>1</option><option>2</option><option>3</option><option>4</option></select></div>
+        </div>
+        <div class="form-group"><label for="suite">Suite Preference</label><select id="suite" name="suite"><option value="">No preference</option><option>Classic Sea-View Suite</option><option>Superior Terrace Suite</option><option>Panorama Suite (Private Pool)</option></select></div>
+        <div class="form-group"><label for="message">Special Requests</label><textarea id="message" name="message" placeholder="Anniversary, dietary requirements, arrival time..."></textarea></div>
+        <button type="submit" class="btn btn-dark form-submit">Send Enquiry →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="logo">Hotel Rocca</span>
+      <p>Fourteen suites carved into the cliffs of Positano, Amalfi Coast, since 1897.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navigate</h4>
+      <ul>
+        <li><a href="#about">The Hotel</a></li>
+        <li><a href="#suites">Suites</a></li>
+        <li><a href="#dining">Dining</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#book">Reserve</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li style="margin-top:16px; font-size:0.78rem; letter-spacing:1px; color:var(--stone); line-height:1.8;">Via Cristoforo Colombo 12<br>Positano 84017 · Campania · Italy</li>
+        <li style="margin-top:12px;"><a href="mailto:info@hotelrocca.it">info@hotelrocca.it</a></li>
+        <li><a href="https://www.instagram.com/hotelroccapositano" target="_blank">Instagram</a></li>
+        <li><a href="https://www.booking.com" target="_blank">Booking.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Hotel Rocca. All rights reserved.</span>
+    <span style="font-size:0.65rem; opacity:0.4;">Built by <a href="https://islastudio.io" style="color:inherit;">Isla Studio</a></span>
+  </div>
+</footer>
+
+<div class="cookie-banner" id="cookieBanner">
+  <p>We use cookies to improve your experience. <a href="#">Learn more</a>.</p>
+  <button class="btn btn-outline-light cookie-accept" onclick="document.getElementById('cookieBanner').style.display='none'; localStorage.setItem('cookie_ok','1')">Accept</button>
+</div>
+
+<script src="js/main.js"></script>
+<script>
+  if (!localStorage.getItem('cookie_ok')) {
+    setTimeout(() => document.getElementById('cookieBanner').classList.add('visible'), 1500);
+  }
+</script>
+</body>
+</html>
